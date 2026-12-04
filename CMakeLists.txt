@@ -29,9 +29,6 @@ set(CMAKE_CXX_STANDARD
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include_directories(src/include)
-if(NOT EMSCRIPTEN)
-  include_directories(${CMAKE_SOURCE_DIR}/third_party/httplib)
-endif()
 
 set(EXTENSION_SOURCES src/stac_extension.cpp)
 add_subdirectory(src/stac)
